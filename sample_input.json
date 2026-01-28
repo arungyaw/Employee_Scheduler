@@ -1,0 +1,96 @@
+{
+    "employees": [
+        "Alice",
+        "Ben",
+        "Carla",
+        "Dev",
+        "Eli",
+        "Farah",
+        "Gina",
+        "Hank",
+        "Ivy"
+    ],
+    "preferences": {
+        "Alice": {
+            "Mon": "morning",
+            "Tue": "morning",
+            "Wed": "morning",
+            "Thu": "morning",
+            "Fri": "morning",
+            "Sat": "morning",
+            "Sun": "morning"
+        },
+        "Ben": {
+            "Mon": "afternoon",
+            "Tue": "afternoon",
+            "Wed": "afternoon",
+            "Thu": "afternoon",
+            "Fri": "afternoon",
+            "Sat": "afternoon",
+            "Sun": "afternoon"
+        },
+        "Carla": {
+            "Mon": "evening",
+            "Tue": "evening",
+            "Wed": "evening",
+            "Thu": "evening",
+            "Fri": "evening",
+            "Sat": "evening",
+            "Sun": "evening"
+        },
+        "Dev": {
+            "Mon": "morning",
+            "Tue": "afternoon",
+            "Wed": "evening",
+            "Thu": "morning",
+            "Fri": "afternoon",
+            "Sat": "evening",
+            "Sun": "morning"
+        },
+        "Eli": {
+            "Mon": "afternoon",
+            "Tue": "evening",
+            "Wed": "morning",
+            "Thu": "afternoon",
+            "Fri": "evening",
+            "Sat": "morning",
+            "Sun": "afternoon"
+        },
+        "Farah": {
+            "Mon": "evening",
+            "Tue": "morning",
+            "Wed": "afternoon",
+            "Thu": "evening",
+            "Fri": "morning",
+            "Sat": "afternoon",
+            "Sun": "evening"
+        },
+        "Gina": {
+            "Mon": "morning",
+            "Tue": "morning",
+            "Wed": "afternoon",
+            "Thu": "afternoon",
+            "Fri": "evening",
+            "Sat": "evening",
+            "Sun": "morning"
+        },
+        "Hank": {
+            "Mon": "afternoon",
+            "Tue": "afternoon",
+            "Wed": "evening",
+            "Thu": "evening",
+            "Fri": "morning",
+            "Sat": "morning",
+            "Sun": "afternoon"
+        },
+        "Ivy": {
+            "Mon": "evening",
+            "Tue": "evening",
+            "Wed": "morning",
+            "Thu": "morning",
+            "Fri": "afternoon",
+            "Sat": "afternoon",
+            "Sun": "evening"
+        }
+    }
+}
