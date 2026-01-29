@@ -1,0 +1,386 @@
+{
+  "employees": [
+    "Arun",
+    "Joshua",
+    "Hari",
+    "Gopal",
+    "Amrita",
+    "Kapil",
+    "Skyler",
+    "Garrett",
+    "Jay",
+    "Joy"
+  ],
+  "preferences": {
+    "Amrita": {
+      "Fri": [
+        "morning",
+        "afternoon",
+        "evening"
+      ],
+      "Mon": [
+        "afternoon",
+        "morning",
+        "evening"
+      ],
+      "Sat": [
+        "afternoon",
+        "morning",
+        "evening"
+      ],
+      "Sun": [
+        "afternoon",
+        "morning",
+        "evening"
+      ],
+      "Thu": [
+        "morning",
+        "afternoon",
+        "evening"
+      ],
+      "Tue": [
+        "afternoon",
+        "evening",
+        "morning"
+      ],
+      "Wed": [
+        "morning",
+        "afternoon",
+        "evening"
+      ]
+    },
+    "Arun": {
+      "Fri": [
+        "morning",
+        "afternoon",
+        "evening"
+      ],
+      "Mon": [
+        "morning",
+        "afternoon",
+        "evening"
+      ],
+      "Sat": [
+        "morning",
+        "afternoon",
+        "evening"
+      ],
+      "Sun": [
+        "morning",
+        "afternoon",
+        "evening"
+      ],
+      "Thu": [
+        "morning",
+        "afternoon",
+        "evening"
+      ],
+      "Tue": [
+        "morning",
+        "afternoon",
+        "evening"
+      ],
+      "Wed": [
+        "morning",
+        "afternoon",
+        "evening"
+      ]
+    },
+    "Garrett": {
+      "Fri": [
+        "evening",
+        "afternoon",
+        "morning"
+      ],
+      "Mon": [
+        "evening",
+        "afternoon",
+        "morning"
+      ],
+      "Sat": [
+        "evening",
+        "afternoon",
+        "morning"
+      ],
+      "Sun": [
+        "evening",
+        "afternoon",
+        "morning"
+      ],
+      "Thu": [
+        "evening",
+        "afternoon",
+        "morning"
+      ],
+      "Tue": [
+        "evening",
+        "afternoon",
+        "morning"
+      ],
+      "Wed": [
+        "evening",
+        "afternoon",
+        "morning"
+      ]
+    },
+    "Gopal": {
+      "Fri": [
+        "evening",
+        "morning",
+        "afternoon"
+      ],
+      "Mon": [
+        "morning",
+        "afternoon",
+        "evening"
+      ],
+      "Sat": [
+        "afternoon",
+        "morning",
+        "evening"
+      ],
+      "Sun": [
+        "afternoon",
+        "morning",
+        "evening"
+      ],
+      "Thu": [
+        "morning",
+        "afternoon",
+        "evening"
+      ],
+      "Tue": [
+        "evening",
+        "morning",
+        "afternoon"
+      ],
+      "Wed": [
+        "afternoon",
+        "morning",
+        "evening"
+      ]
+    },
+    "Hari": {
+      "Fri": [
+        "morning",
+        "afternoon",
+        "evening"
+      ],
+      "Mon": [
+        "morning",
+        "evening",
+        "afternoon"
+      ],
+      "Sat": [
+        "morning",
+        "afternoon",
+        "evening"
+      ],
+      "Sun": [
+        "morning",
+        "afternoon",
+        "evening"
+      ],
+      "Thu": [
+        "morning",
+        "afternoon",
+        "evening"
+      ],
+      "Tue": [
+        "morning",
+        "evening",
+        "afternoon"
+      ],
+      "Wed": [
+        "morning",
+        "evening",
+        "afternoon"
+      ]
+    },
+    "Jay": {
+      "Fri": [
+        "afternoon",
+        "evening",
+        "morning"
+      ],
+      "Mon": [
+        "evening",
+        "afternoon",
+        "morning"
+      ],
+      "Sat": [
+        "afternoon",
+        "evening",
+        "morning"
+      ],
+      "Sun": [
+        "afternoon",
+        "evening",
+        "morning"
+      ],
+      "Thu": [
+        "afternoon",
+        "evening",
+        "morning"
+      ],
+      "Tue": [
+        "morning",
+        "evening",
+        "afternoon"
+      ],
+      "Wed": [
+        "afternoon",
+        "evening",
+        "morning"
+      ]
+    },
+    "Joshua": {
+      "Fri": [
+        "afternoon",
+        "evening",
+        "morning"
+      ],
+      "Mon": [
+        "afternoon",
+        "evening",
+        "morning"
+      ],
+      "Sat": [
+        "afternoon",
+        "evening",
+        "morning"
+      ],
+      "Sun": [
+        "afternoon",
+        "evening",
+        "morning"
+      ],
+      "Thu": [
+        "afternoon",
+        "evening",
+        "morning"
+      ],
+      "Tue": [
+        "afternoon",
+        "evening",
+        "morning"
+      ],
+      "Wed": [
+        "afternoon",
+        "evening",
+        "morning"
+      ]
+    },
+    "Joy": {
+      "Fri": [
+        "evening",
+        "afternoon",
+        "morning"
+      ],
+      "Mon": [
+        "afternoon",
+        "evening",
+        "morning"
+      ],
+      "Sat": [
+        "evening",
+        "afternoon",
+        "morning"
+      ],
+      "Sun": [
+        "evening",
+        "afternoon",
+        "morning"
+      ],
+      "Thu": [
+        "evening",
+        "afternoon",
+        "morning"
+      ],
+      "Tue": [
+        "afternoon",
+        "evening",
+        "morning"
+      ],
+      "Wed": [
+        "afternoon",
+        "evening",
+        "morning"
+      ]
+    },
+    "Kapil": {
+      "Fri": [
+        "afternoon",
+        "morning",
+        "evening"
+      ],
+      "Mon": [
+        "afternoon",
+        "morning",
+        "evening"
+      ],
+      "Sat": [
+        "morning",
+        "evening",
+        "afternoon"
+      ],
+      "Sun": [
+        "morning",
+        "evening",
+        "afternoon"
+      ],
+      "Thu": [
+        "evening",
+        "afternoon",
+        "morning"
+      ],
+      "Tue": [
+        "morning",
+        "afternoon",
+        "evening"
+      ],
+      "Wed": [
+        "evening",
+        "morning",
+        "afternoon"
+      ]
+    },
+    "Skyler": {
+      "Fri": [
+        "morning",
+        "evening",
+        "afternoon"
+      ],
+      "Mon": [
+        "morning",
+        "evening",
+        "afternoon"
+      ],
+      "Sat": [
+        "morning",
+        "evening",
+        "afternoon"
+      ],
+      "Sun": [
+        "morning",
+        "evening",
+        "afternoon"
+      ],
+      "Thu": [
+        "morning",
+        "evening",
+        "afternoon"
+      ],
+      "Tue": [
+        "morning",
+        "evening",
+        "afternoon"
+      ],
+      "Wed": [
+        "morning",
+        "evening",
+        "afternoon"
+      ]
+    }
+  }
+}
